@@ -11,6 +11,10 @@ module sonic-hash {
 
     description "HASH YANG Module for SONiC OS";
 
+    revision 2026-12-17 {
+        description "Added ECMP and LAG hash offset configuration";
+    }
+
     revision 2023-09-25 {
         description "Added hashing algorithm configuration";
     }
@@ -73,6 +77,20 @@ module sonic-hash {
                 leaf lag_hash_algorithm {
                     description "Hash algorithm for hashing packets going through LAG";
                     type stypes:hash-algorithm;
+                }
+
+                leaf ecmp_hash_offset {
+                    description
+                        "Override the ECMP hash offset. Removing this field restores
+                         the current APPL_DB offset, or zero if it is missing or invalid.";
+                    type uint8;
+                }
+
+                leaf lag_hash_offset {
+                    description
+                        "Override the LAG hash offset. Removing this field restores
+                         the current APPL_DB offset, or zero if it is missing or invalid.";
+                    type uint8;
                 }
 
             }

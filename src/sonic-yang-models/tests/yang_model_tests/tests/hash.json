@@ -17,5 +17,13 @@
     "SWITCH_HASH_INVALID_LAG_HASH_ALGORITHM": {
         "desc": "Configure invalid LAG_HASH_ALGORITHM in SWITCH_HASH.",
         "eStrKey": "InvalidValue"
+    },
+    "SWITCH_HASH_INVALID_ECMP_HASH_OFFSET": {
+        "desc": "Configure invalid ECMP_HASH_OFFSET in SWITCH_HASH.",
+        "eStrKey": "Bounds"
+    },
+    "SWITCH_HASH_INVALID_LAG_HASH_OFFSET": {
+        "desc": "Configure invalid LAG_HASH_OFFSET in SWITCH_HASH.",
+        "eStrKey": "Bounds"
     }
 }

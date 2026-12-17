@@ -23,6 +23,8 @@
                         "INNER_SRC_IP",
                         "IPV6_FLOW_LABEL"
                     ],
+                    "ecmp_hash_offset": "0",
+                    "lag_hash_offset": "255",
                     "ecmp_hash_algorithm": "CRC",
                     "lag_hash_algorithm": "XOR"
                 }
@@ -65,6 +67,24 @@
             "sonic-hash:SWITCH_HASH": {
                 "sonic-hash:GLOBAL": {
                     "lag_hash_algorithm": "INVALID_VALUE"
+                }
+            }
+        }
+    },
+    "SWITCH_HASH_INVALID_ECMP_HASH_OFFSET": {
+        "sonic-hash:sonic-hash": {
+            "sonic-hash:SWITCH_HASH": {
+                "sonic-hash:GLOBAL": {
+                    "ecmp_hash_offset": "256"
+                }
+            }
+        }
+    },
+    "SWITCH_HASH_INVALID_LAG_HASH_OFFSET": {
+        "sonic-hash:sonic-hash": {
+            "sonic-hash:SWITCH_HASH": {
+                "sonic-hash:GLOBAL": {
+                    "lag_hash_offset": "-1"
                 }
             }
         }
